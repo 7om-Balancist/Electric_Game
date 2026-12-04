@@ -1,36 +1,57 @@
-# Keil / MDK 构建产物与本地设置
-MDK-ARM/*/
+# ============ Keil / MDK 构建产物 ============
 *.o
 *.d
+*.crf
+*.dep
+*.lnp
+*.lst
+*.map
 *.axf
 *.bin
 *.hex
-*.map
-*.lnp
-*.dep
 *.htm
-*.crf
-*.lst
 *.sct
 *.iex
 *.build_log.htm
+Objects/
+Listings/
 
-# 调试器与用户界面状态
+# 各工程的输出目录
+MDK-ARM/App_A/
+MDK-ARM/App_B/
+MDK-ARM/Boot2/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+Bootloader/MDK-ARM/Boot/
+Bootloader/MDK-ARM/RTE/
+Bootloader/MDK-ARM/DebugConfig/
+
+# ============ Keil 用户/调试设置（本机相关） ============
 *.uvguix.*
 *.uvoptx
 JLinkLog.txt
 JLinkSettings.ini
 build_*.log
+EventRecorderStub.scvd
 
-# 系统文件
+# ============ Python ============
+__pycache__/
+*.pyc
+*.pyo
+
+# ============ IDE ============
+.idea/
+.vscode/
+
+# ============ 系统 ============
 Thumbs.db
 desktop.ini
 .DS_Store
 
-# IDE
-.idea/
-.vscode/
-
-# Python
-__pycache__/
-*.pyc
+# ============ 备份 / 临时文件 ============
+*.bak
+*.orig
+*.rej
+*~
+*.swp
+*_BASELINE_*
