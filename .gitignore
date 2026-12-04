@@ -1,0 +1,36 @@
+# Keil / MDK 构建产物与本地设置
+MDK-ARM/*/
+*.o
+*.d
+*.axf
+*.bin
+*.hex
+*.map
+*.lnp
+*.dep
+*.htm
+*.crf
+*.lst
+*.sct
+*.iex
+*.build_log.htm
+
+# 调试器与用户界面状态
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+JLinkSettings.ini
+build_*.log
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
